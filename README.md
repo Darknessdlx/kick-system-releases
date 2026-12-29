@@ -1,28 +1,32 @@
-# Kick System — Descargas y Actualizaciones Oficiales (Windows)
+# Kick System — Descargas y Actualizaciones Oficiales
 
-Este repositorio se utiliza **exclusivamente** para distribuir instaladores oficiales firmados y metadatos de actualización automática (`latest.json`) de **Kick System** para Windows 10/11 (64 bits).
+Este repositorio se utiliza **exclusivamente** para distribuir instaladores oficiales firmados, la app Android complementaria y metadatos de actualización automática (`latest.json`) de **Kick System**.
 
 > El código fuente del producto es privado y **no** se publica en este repositorio.
 
 ---
 
-## Descarga rápida (última versión)
+## Descargas rápidas
 
-- **[Ir a la última versión publicada (Releases / Latest)](https://github.com/Darknessdlx/kick-system-releases/releases/latest)**
-- **Instalador recomendado (NSIS `.exe`):** `Kick.System_1.0.0_x64-setup.exe` *(instalación rápida por usuario, compatible con actualizaciones integradas)*
-- **Instalador alternativo (WiX `.msi`):** `Kick.System_1.0.0_x64_es-ES.msi` *(entornos corporativos / IT)*
+- **Windows (última versión — `v1.4.0`):** [Ir a Releases / Latest](https://github.com/Darknessdlx/kick-system-releases/releases/latest)
+  - Recomendado (`.exe` NSIS): `Kick.System_1.4.0_x64-setup.exe` *(compatible con actualizaciones integradas)*
+  - Alternativo (`.msi` WiX): `Kick.System_1.4.0_x64_es-ES.msi` *(entornos administrados / IT)*
+- **Android (`mobile-v1.0.0`):** [Kick System Control v1.0.0 (.apk)](https://github.com/Darknessdlx/kick-system-releases/releases/tag/mobile-v1.0.0) *(control de juez con vibración real; iPhone funciona directo desde la cámara sin instalar nada)*
 
 ---
 
-## Requisitos e instalación
+## Requisitos, licencia y soporte
 
 - **Sistema operativo:** Windows 10 o Windows 11 (64 bits).
-- **Operación:** **100% offline** (incluye prueba gratuita automática de 14 días).
-- **Actualizaciones:** Tus torneos, resultados, presets y licencia se conservan al instalar una versión nueva encima.
+- **Operación:** **100% offline** tras activar tu licencia (`.kslic` o serial).
+- **Solicitar licencia o soporte:** instala el programa, copia tu **ID de equipo** (`KS-XXXX-XXXX-XXXX`) y envíalo por:
+  - **WhatsApp:** `222 208 3318`
+  - **Correo:** `wolftkdav@gmail.com`
+- **Actualizaciones:** tus torneos, resultados, presets y licencia se conservan al instalar una versión nueva encima.
 
 ### Nota sobre Windows SmartScreen
 
-Mientras las primeras versiones (`v1.0.x`) se distribuyen sin certificado comercial de firma de código, Windows SmartScreen puede mostrar la pantalla *"Windows protegió su PC"*:
+Mientras Kick System se distribuye sin certificado comercial de firma de código, Windows SmartScreen puede mostrar *"Windows protegió su PC"*:
 
 1. Verifica opcionalmente la integridad del instalador con `SHA-256` (ver abajo).
 2. Haz clic en **Más información**.
@@ -35,7 +39,7 @@ Mientras las primeras versiones (`v1.0.x`) se distribuyen sin certificado comerc
 Descarga `SHA256SUMS.txt` desde el mismo release y ejecuta en PowerShell dentro de la carpeta de descarga:
 
 ```powershell
-Get-FileHash .\Kick.System_1.0.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Kick.System_1.4.0_x64-setup.exe -Algorithm SHA256
 ```
 
 Compara el resultado con el hash listado en `SHA256SUMS.txt`.
@@ -44,10 +48,6 @@ Compara el resultado con el hash listado en `SHA256SUMS.txt`.
 
 ## Metadatos del actualizador automático
 
-El endpoint público utilizado de forma opcional por Kick System para comprobar nuevas versiones es:
-
 ```text
 https://github.com/Darknessdlx/kick-system-releases/releases/latest/download/latest.json
 ```
-
-Los instaladores están firmados criptográficamente (`.exe.sig`) con la clave oficial de publicación de Kick System.
