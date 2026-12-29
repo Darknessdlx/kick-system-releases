@@ -8,9 +8,9 @@ Este repositorio se utiliza **exclusivamente** para distribuir instaladores ofic
 
 ## Descargas rápidas
 
-- **Windows (última versión — `v1.4.0`):** [Ir a Releases / Latest](https://github.com/Darknessdlx/kick-system-releases/releases/latest)
-  - Recomendado (`.exe` NSIS): `Kick.System_1.4.0_x64-setup.exe` *(compatible con actualizaciones integradas)*
-  - Alternativo (`.msi` WiX): `Kick.System_1.4.0_x64_es-ES.msi` *(entornos administrados / IT)*
+- **Windows (última versión — `v1.5.0`):** [Ir a Releases / Latest](https://github.com/Darknessdlx/kick-system-releases/releases/latest)
+  - Recomendado (`.exe` NSIS): `Kick.System_1.5.0_x64-setup.exe` *(compatible con actualizaciones integradas)*
+  - Alternativo (`.msi` WiX): `Kick.System_1.5.0_x64_es-ES.msi` *(entornos administrados / IT)*
 - **Android (`mobile-v1.0.0`):** [Kick System Control v1.0.0 (.apk)](https://github.com/Darknessdlx/kick-system-releases/releases/tag/mobile-v1.0.0) *(control de juez con vibración real; iPhone funciona directo desde la cámara sin instalar nada)*
 
 ---
@@ -39,7 +39,7 @@ Mientras Kick System se distribuye sin certificado comercial de firma de código
 Descarga `SHA256SUMS.txt` desde el mismo release y ejecuta en PowerShell dentro de la carpeta de descarga:
 
 ```powershell
-Get-FileHash .\Kick.System_1.4.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Kick.System_1.5.0_x64-setup.exe -Algorithm SHA256
 ```
 
 Compara el resultado con el hash listado en `SHA256SUMS.txt`.
